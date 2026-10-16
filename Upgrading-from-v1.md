@@ -6,7 +6,6 @@ What you may have to do yourself:
 - With a broker ACL, give MineQTT write access to the v1 status topic for the first start ([Retained messages](#retained-messages)).
 - A Block Sensor or Block Emitter topic that breaks the topic rules stops working; `/mineqtt devices info` shows why ([Block Observer and Block Placer](#block-observer-and-block-placer)).
 - A Light Remote whose lamps were not found loses its topic: wire it yourself ([Wall Switch](#wall-switch)).
-- A world an earlier v2 test build already migrated: check each lamp's area and device automations in Home Assistant ([Home Assistant](#home-assistant)).
 
 ## Renamed blocks
 
@@ -199,16 +198,6 @@ v1 saved a block's owner by name only. The name is now resolved to the player's 
 - They keep their devices too. The "MineQTT RGB LED" device of each topic becomes the MineQTT device, with its device id, area and device automations.
 - Lamps that shared one topic become one [group](Wires-and-Groups#groups) and stay one light.
 - This also works for lamps in chunks nobody visits, and when Home Assistant is offline during the upgrade.
-
-### Worlds an earlier v2 test build migrated
-
-This applies only if an earlier v2 test build already migrated your world. That build left an empty "MineQTT RGB LED" device next to each migrated lamp.
-
-- The device config now names both devices. Each lamp keeps its `light.…` entity id and history.
-- **Home Assistant 2026.10** logs "Invalid device info … already registered" for those lamps. It does not add their sensors until its next restart. Then it keeps one of the two devices (which one varies) and removes the other.
-- **Older versions such as 2025.2** keep both devices without errors. Delete the empty device under Settings → Devices. If that fails with "Unknown error", restart Home Assistant and delete it again.
-
-> **Warning:** Either way, a lamp can end up on the device the test build made. That device has a different device id and not the old device's area, so device automations aimed at the old device stop working. Check each lamp's area and device automations afterwards and set them again.
 
 ## Lamp state
 

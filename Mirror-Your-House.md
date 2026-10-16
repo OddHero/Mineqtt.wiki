@@ -1,4 +1,4 @@
-The Home Assistant twin brings real Home Assistant entities into Minecraft and lets Minecraft switch them back. It arrived with milestone 3 (0.7.0). This page explains what it does and how to set up Home Assistant for it.
+The Home Assistant twin brings real Home Assistant entities into Minecraft and lets Minecraft switch them back. It arrived in 0.7.0. This page explains what it does and how to set up Home Assistant for it.
 
 ## What it does
 

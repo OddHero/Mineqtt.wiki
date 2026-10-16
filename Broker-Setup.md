@@ -61,14 +61,6 @@ A Redstone Output whose chunk loads after a Redstone Input on the same server ch
 - A broker that withholds it leaves such an output at its saved level until the input's next change.
 - Outputs on other servers and on MQTT 3.1.1 are not affected.
 
-To test your broker, run:
-
-```sh
-./gradlew :common:26.2:verifyBrokerSmoke --args=host:port
-```
-
-"own retained message on a no-local subscribe: yes" means your broker delivers it.
-
 ## Write access to shared topics
 
 Give other broker users write access to `mineqtt/shared/#` and to Raw Link topics only if you trust them.

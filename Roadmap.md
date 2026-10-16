@@ -1,6 +1,6 @@
 What each release brought, and what comes next. The full list of changes per release is in [`CHANGELOG.md`](https://github.com/OddHero/Mineqtt/blob/main/CHANGELOG.md).
 
-## 0.6.0: milestones 1 and 2
+## 0.6.0
 
 - Connect to an MQTT broker over TCP, TLS or WebSockets, MQTT 5 or 3.1.1, with username/password authentication. MQTT stays disabled until a broker is configured.
 - [Home Assistant](Home-Assistant) discovery: the bridge device, Smart Lamp (effects and transitions), Redstone Output, Redstone Input, Presence Sensor, Smart Plug, Climate Sensor, Wall Switch (event entity and device triggers) and groups.
@@ -38,5 +38,5 @@ What each release brought, and what comes next. The full list of changes per rel
 
 ## Planned
 
-- **Milestone 5:** hardening, localisation and a documentation site.
-- **Milestone 6:** flows, like Node-RED made of blocks: logic blocks, data cables and a Flow Terminal.
+- Hardening, localisation and a documentation site.
+- Flows, like Node-RED made of blocks: logic blocks, data cables and a Flow Terminal.

@@ -73,7 +73,6 @@ A channel is an item or paper name, as in the v1 slots.
 - Paper named with a full topic, such as `mineqtt/shared/garage`, is used as written.
 - **The exception:** a topic its owner's v1 blocks already used stays as written, for that owner only. A v1 Redstone Output on `minecraft/stone` follows its owner's new stone links, but not another player's, which go to `mineqtt/shared/minecraft/stone`.
 - When a link moves or is refused, the player who set it (or its owner) is told in chat and in the action bar. The device screen shows why.
-- Links saved by a v2 test build that the allowlist now refuses were moved this way once.
 
 ## Wireless redstone
 
@@ -99,7 +98,7 @@ A Redstone Input publishes every edge on its Raw Link *retained*. The topic ther
 - An input with a custom `TOGGLE` payload is not retained: a stored toggle would flip every receiver again whenever it subscribes. It publishes its edges only, as in v1.
 - An input converted from a Static Publisher publishes rising edges only, with its on payload: an event, never retained and never published again on its own ([Upgrading from v1](Upgrading-from-v1#static-publisher)).
 - Presence Sensor counts and Climate Sensor readings are not retained.
-- Worlds from v1 and M1 switch to retained automatically.
+- Worlds from v1 switch to retained automatically.
 
 **Forgotten inputs**
 

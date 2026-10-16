@@ -34,6 +34,5 @@
 - [Upgrading from v1](Upgrading-from-v1)
 
 **Project**
-- [Development](Development)
 - [Roadmap](Roadmap)
 - [Changelog](https://github.com/OddHero/Mineqtt/blob/main/CHANGELOG.md)

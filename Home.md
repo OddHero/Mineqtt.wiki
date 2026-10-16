@@ -82,7 +82,6 @@ New here? Start with [Getting Started](Getting-Started).
 - [Upgrading from v1](Upgrading-from-v1): what changes for worlds and configs from MineQTT v1.
 
 **Project**
-- [Development](Development): build, run, test and release MineQTT.
 - [Roadmap](Roadmap): what each release brought and what is planned.
 - [Changelog](https://github.com/OddHero/Mineqtt/blob/main/CHANGELOG.md): the changes of every release.
 
