@@ -1,0 +1,1 @@
+[MineQTT on GitHub](https://github.com/OddHero/Mineqtt) · [Modrinth](https://modrinth.com/mod/mineqtt) · [Releases](https://github.com/OddHero/Mineqtt/releases) · [Changelog](https://github.com/OddHero/Mineqtt/blob/main/CHANGELOG.md)
