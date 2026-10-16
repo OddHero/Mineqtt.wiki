@@ -86,11 +86,12 @@ Formerly the Block Emitter. It places its `block` in front (`place`) and clears 
 - `block` (a setting)
 - `placed`
 - `last_result`
+- `choices`: the blocks in the container behind it and the block it is set to ([Choosing from the container](#choosing-from-the-container))
 - `location`
 
 **Ways to place and clear**
 
-- Home Assistant's select of placeable blocks, with *Place* and *Clear* buttons.
+- Home Assistant's select of blocks, with *Place* and *Clear* buttons.
 - The *Controls* tab.
 - `/mineqtt devices action <placer> place`
 - Its Raw Link, which takes:
@@ -106,16 +107,31 @@ Formerly the Block Emitter. It places its `block` in front (`place`) and clears 
 
 ## What a Block Placer places
 
-- Only blocks in the block tag `#mineqtt:placeable`. By default these are the wool, concrete and terracotta colours, glass and stained glass, the redstone lamp and the sea lantern (68 blocks).
+- Any block in the container behind it, while placing costs the item (`blockPlacer.consumeItems`) and `blockPlacer.containerUnlocks` is on (both are by default). Put stone or planks into the chest and the placer can build them.
+- Otherwise only blocks in the block tag `#mineqtt:placeable`. By default these are the wool, concrete and terracotta colours, glass and stained glass, the redstone lamp and the sea lantern (68 blocks).
 - A datapack extends the tag with `data/mineqtt/tags/block/placeable.json`, e.g. `{"values":["minecraft:oak_planks"]}`. After `/reload`, Home Assistant's select offers the new blocks.
-- Whatever the tag says, a placer never places:
+- Whatever the tag or the container says, a placer never places:
   - a block with a block entity
   - a game master block
   - TNT
   - a block no tool breaks
   - a fluid, fire, air or a portal
+  - a block of two parts, such as a door or a tall flower
+  - a block without an item of its own, such as a piston head
+- It refuses a block that cannot stand in front, such as a torch with no wall to hold it.
 - It refuses NBT or block entity data, display names, and blocks given by their properties alone.
 - A placement without properties takes the state a dispenser would place.
+
+## Choosing from the container
+
+Home Assistant's block select offers what the container behind the placer holds:
+
+- The blocks of the block items in the container, read through the side the placer touches, and the block it is set to.
+- The placer looks again every five seconds, and right after each place and clear.
+- Without a container it may open, or with `consumeItems` off, the select offers the `#mineqtt:placeable` list.
+- An empty container offers only the block it is set to, or the list when none is set.
+- The placer reads the container only where it may also take from it: the same claim as the placer, or its owner online and allowed to open containers there. A neighbour's chest across a claim line stays private.
+- The state's `choices` holds the same list, for automations.
 
 ## Where a Block Placer places
 

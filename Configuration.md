@@ -137,6 +137,7 @@ These keys control [World Telemetry](World-Telemetry) and what is published abou
 | `blockPlacer.enabled` | false | Lets Block Placers place and clear blocks. While it is off, a placer listens on nothing and answers every action with "disabled". |
 | `blockPlacer.playersMayConfigure` | `AUTO` | Whether players who may otherwise configure a Block Placer may do so. `AUTO` = yes on integrated servers, no on dedicated servers. |
 | `blockPlacer.consumeItems` | true | A placed block costs its item from the container behind the Block Placer; clearing returns it. |
+| `blockPlacer.containerUnlocks` | true | While `consumeItems` is on, any block in the container behind a Block Placer may be placed, not only `#mineqtt:placeable`. The code's hard denies still hold. Off: the tag only. |
 | `blockObserver.exportBlockEntityData` | false | Include the observed block's block-entity data in the Block Observer's `full` Raw Link payload. Never in Home Assistant. |
 
 - `blockPlacer.playersMayConfigure` covers the placer's block, its Raw Link and its other settings. Operators always may. The owner may always set its access mode.
@@ -178,6 +179,10 @@ MineQTT 0.8.0 added the keys for world telemetry, players, the Block Placer and 
 - **An existing config needs no change.** A missing key takes its default and is written on the next save.
 - **NeoForge:** they are the TOML tables `[telemetry]`, `[blockObserver]` and `[rooms]`, plus two keys in `[blockPlacer]` and one in `[limits]`.
 - **Fabric:** they are the **World** category of the Mod Menu screen.
+
+## Keys added in 0.9.0
+
+MineQTT 0.9.0 added `blockPlacer.containerUnlocks` (in `[blockPlacer]` on NeoForge, the **World** category on Fabric). An existing config gets its default, on.
 - **Invalid values:** a value out of range falls back to its default, with one log line. The two player keys are the exception: an invalid `telemetry.players` counts as `OFF` and an invalid `telemetry.publishPlayerNames` as `false` (the narrowest value, with one log line) until it is fixed.
 
 ## Keys added in 0.10.0
