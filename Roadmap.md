@@ -36,6 +36,16 @@ What each release brought, and what comes next. The full list of changes per rel
 - A device-centric Configurator explorer: your devices by room, Use, Locate and Open from afar, and a room's All on and All off.
 - An example Home Assistant dashboard of the world.
 
+## 0.9.0: every Minecraft version
+
+- One jar per loader for every Minecraft release from 1.21 to 1.21.11 and from 26.1.2 to 26.3 ([Supported versions](Home#supported-versions)).
+- The Block Placer builds whatever is in the container behind it, chosen from Home Assistant.
+
+## 0.10.0: the Container Observer and the Entity Observer
+
+- The [Container Observer](Container-and-Entity-Observer#container-observer): how full a chest, barrel, furnace or any other container is, and what it holds, by item id.
+- The [Entity Observer](Container-and-Entity-Observer#entity-observer): the entity in front, with its type, name, health and details, and its raw data on the Raw Link without foreign UUIDs. Players only by consent.
+
 ## Planned
 
 - Hardening, localisation and a documentation site.

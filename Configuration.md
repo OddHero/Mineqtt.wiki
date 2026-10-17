@@ -81,7 +81,7 @@ When the environment variable `MINEQTT_PASSWORD` is set, it replaces the configu
 - A player who owns as many devices cannot place another device (the action bar says why) or claim an ownerless one.
 - Operators are not limited.
 - Only placing and claiming are checked. Devices made by `/setblock`, `/clone` or structures are kept, and so are an owner's devices above a lowered limit.
-- The timers, the Block Observer and the Block Placer are devices and count. The Bridge Console is no device and does not.
+- The timers, the observers and the Block Placer are devices and count. The Bridge Console is no device and does not.
 
 **Wires** (`limits.maxWiresPerPlayer`): wires made from the console or a command block count for nobody.
 
@@ -143,6 +143,16 @@ These keys control [World Telemetry](World-Telemetry) and what is published abou
 - `blockObserver.exportBlockEntityData` applies only when observer and target share a claim (or no claim mod is installed).
 - Details: [Block Observer and Placer](Block-Observer-and-Placer).
 
+## Entity Observer
+
+| Key | Default | Meaning |
+|---|---|---|
+| `entityObserver.exportEntityData` | true | Include the observed entity's data in the Entity Observer's `full` Raw Link payload. Never a player's, never in Home Assistant. |
+
+- With a claim mod, only for an entity in the observer's own claim.
+- The data leaves out every UUID but the entity's own, player head profiles and book authors.
+- Details: [Entity Observer payloads](Container-and-Entity-Observer#entity-observer-payloads).
+
 ## Rooms
 
 | Key | Default | Meaning |
@@ -169,3 +179,7 @@ MineQTT 0.8.0 added the keys for world telemetry, players, the Block Placer and 
 - **NeoForge:** they are the TOML tables `[telemetry]`, `[blockObserver]` and `[rooms]`, plus two keys in `[blockPlacer]` and one in `[limits]`.
 - **Fabric:** they are the **World** category of the Mod Menu screen.
 - **Invalid values:** a value out of range falls back to its default, with one log line. The two player keys are the exception: an invalid `telemetry.players` counts as `OFF` and an invalid `telemetry.publishPlayerNames` as `false` (the narrowest value, with one log line) until it is fixed.
+
+## Keys added in 0.10.0
+
+MineQTT 0.10.0 added `entityObserver.exportEntityData` (the table `[entityObserver]` on NeoForge, the **World** category on Fabric). An existing config gets its default, on.

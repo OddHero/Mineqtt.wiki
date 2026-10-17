@@ -1,4 +1,4 @@
-The Block Observer reports the block in front of it. The Block Placer places a block in front of it and clears it again. Both are devices, with Home Assistant entities and a [Raw Link](Raw-Links). Their server settings are under [Block Placer and Block Observer](Configuration#block-placer-and-block-observer).
+The Block Observer reports the block in front of it. The Block Placer places a block in front of it and clears it again. Both are devices, with Home Assistant entities and a [Raw Link](Raw-Links). Their server settings are under [Block Placer and Block Observer](Configuration#block-placer-and-block-observer). The Container Observer and the Entity Observer have a page of their own: [Container and Entity Observer](Container-and-Entity-Observer).
 
 ## Block Observer
 

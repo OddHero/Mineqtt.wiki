@@ -24,10 +24,12 @@ Patterns list the crafting grid's rows from top to bottom, separated by `/`. A s
 | Alarm Clock | `SCS / RNR / SSS` | S smooth stone, C clock, R redstone, N Network Chip |
 | Block Observer (formerly Block Sensor) | `SOS / ONO / SSS` | S smooth stone, O observer, N Network Chip |
 | Block Placer (formerly Block Emitter) | `SDS / RNR / SSS` | S smooth stone, D dispenser, R redstone, N Network Chip |
+| Container Observer | `SCS / SNS / SSS` | S smooth stone, C comparator, N Network Chip |
+| Entity Observer | `SGS / ONO / SSS` | S smooth stone, G spyglass, O observer, N Network Chip |
 | Configurator (formerly Cyberdeck) | `_CA / _CN / S__` | _ empty, C copper ingot, A amethyst shard, N Network Chip, S stick |
 | Bridge Console (formerly Terminal) | `IGI / NCN / III` | I iron ingot, G glass, N Network Chip, C comparator |
 
-> **Note:** The letters mean different items in different recipes. In the Configurator, S is a stick, not smooth stone. In the Bridge Console, C is a comparator, not a copper ingot.
+> **Note:** The letters mean different items in different recipes. In the Configurator, S is a stick, not smooth stone. In the Container Observer and the Bridge Console, C is a comparator, not a copper ingot.
 
 ## Timer cycle
 

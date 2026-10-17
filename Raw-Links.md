@@ -23,6 +23,9 @@ What each device does with its Raw Link:
 | [Timers](Timers#raw-link) | Publish `ON` on each fire, never retained |
 | [Block Observer](Block-Observer-and-Placer#block-observer-payloads) | Sends its `payload` on every change, never retained |
 | [Block Placer](Block-Observer-and-Placer#block-placer) | Takes `place`, `clear` or a block |
+| [Entity Observer](Container-and-Entity-Observer#entity-observer-payloads) | Sends its `payload` whenever it changes |
+
+The Container Observer has no Raw Link.
 
 ## Setting a Raw Link
 

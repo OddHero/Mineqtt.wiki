@@ -55,7 +55,8 @@ For a sharing player:
 - Their joins and leaves on *Player event* carry their name ([Player events](World-Telemetry#player-events)).
 - Their deaths and advancements are published.
 - They get a [presence device](#presence-devices).
-- With [full sharing](#full-sharing), also their health, dimension and position.
+- With [full sharing](#full-sharing), also their health, dimension and position, and their name at an
+  [Entity Observer](Container-and-Entity-Observer#players-in-front).
 
 ## Presence devices
 
@@ -112,7 +113,19 @@ How they update:
 - At most 20 such updates a second for the whole server.
 - Nothing of it is kept after the player quits.
 
+An [Entity Observer](Container-and-Entity-Observer#players-in-front) names a fully sharing player who stands in front
+of it. A name at a fixed spot tells where the player is, so it takes full sharing, as a position does.
+
 `share on`, or a server narrowed to `PRESENCE`, removes the three sensors and keeps the device.
+
+## What devices tell about players
+
+Some devices see players. They report them without their consent only as a count or a kind, never by name:
+
+- **Entity Observer:** counts a player in front and shows them as `minecraft:player`. Their name only with full
+  sharing; never their health, distance, details, position or entity data
+  ([Players in front](Container-and-Entity-Observer#players-in-front)).
+- **Presence Sensor:** counts players nearby ([Presence Sensor](Devices#presence-sensor)).
 
 ## Player topics in the explorer
 
