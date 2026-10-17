@@ -60,7 +60,7 @@ to it and into its group, with the port at each end. Hover a wire to see its map
 - Home Assistant shows one entity for the group and hides its members, unless the group shows them (see
   [The group page](#the-group-page)). Which groups Home Assistant discovers: [Exposing a
   device](Home-Assistant#exposing-a-device).
-- Only lamps, outputs and plugs can be grouped.
+- Only lamps, outputs, plugs and Signal Beacons can be grouped.
 
 You make and change groups in three ways:
 
@@ -71,7 +71,7 @@ You make and change groups in three ways:
 
 ## The group page
 
-On a lamp's, an output's or a plug's *General* tab, the group is a button. It opens the group page:
+On a lamp's, an output's, a plug's or a Signal Beacon's *General* tab, the group is a button. It opens the group page:
 
 - **Name:** edit it and press *Rename*. The slug and topics follow, and Home Assistant keeps the device.
 - How many devices the group holds, and its topic.

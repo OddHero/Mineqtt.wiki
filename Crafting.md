@@ -26,10 +26,15 @@ Patterns list the crafting grid's rows from top to bottom, separated by `/`. A s
 | Block Placer (formerly Block Emitter) | `SDS / RNR / SSS` | S smooth stone, D dispenser, R redstone, N Network Chip |
 | Container Observer | `SCS / SNS / SSS` | S smooth stone, C comparator, N Network Chip |
 | Entity Observer | `SGS / ONO / SSS` | S smooth stone, G spyglass, O observer, N Network Chip |
+| Vibration Sensor | `SVS / SNS / SSS` | S smooth stone, V sculk sensor, N Network Chip |
+| Speaker | `SBS / SNS / SSS` | S smooth stone, B note block, N Network Chip |
+| Smart Lock | `_I_ / ITI / _N_` | _ empty, I iron ingot, T tripwire hook, N Network Chip |
+| Alarm Panel | `BBB / IRI / _N_` | B stone button, I iron ingot, R redstone, _ empty, N Network Chip |
+| Signal Beacon | `IGI / GRG / INI` | I iron ingot, G glass, R redstone, N Network Chip |
 | Configurator (formerly Cyberdeck) | `_CA / _CN / S__` | _ empty, C copper ingot, A amethyst shard, N Network Chip, S stick |
 | Bridge Console (formerly Terminal) | `IGI / NCN / III` | I iron ingot, G glass, N Network Chip, C comparator |
 
-> **Note:** The letters mean different items in different recipes. In the Configurator, S is a stick, not smooth stone. In the Container Observer and the Bridge Console, C is a comparator, not a copper ingot.
+> **Note:** The letters mean different items in different recipes. In the Configurator, S is a stick, not smooth stone. In the Container Observer and the Bridge Console, C is a comparator, not a copper ingot. In the Speaker, B is a note block, not a stone button. In the Smart Lock, T is a tripwire hook, not a redstone torch. G is a spyglass in the Entity Observer and plain glass in the Signal Beacon.
 
 ## Timer cycle
 

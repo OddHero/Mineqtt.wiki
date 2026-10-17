@@ -8,6 +8,10 @@ A right-click *uses* a device that has a natural use:
 - **Smart Lamp**: switches it on or off.
 - **Smart Plug**: switches it on or off.
 - **Wall Switch**: presses the button you hit.
+- **Speaker**: switches its siren on or off.
+- **Signal Beacon**: switches it on or off.
+- **Smart Lock**: a right-click on the plate locks or unlocks it ([Smart Lock](Security-Devices#smart-lock)).
+- **Alarm Panel**: opens its *Keypad* tab ([Alarm Panel](Security-Devices#alarm-panel)).
 
 Every other block opens its screen on a right-click.
 
@@ -33,7 +37,8 @@ Each device shows the tabs that fit its type:
 
 | Tab | What it holds |
 |---|---|
-| *General* | The device's name. On lamps, outputs and plugs also its [group](Wires-and-Groups#the-group-page). The device's [room](Rooms#checking-a-devices-area). |
+| *General* | The device's name. On lamps, outputs, plugs and Signal Beacons also its [group](Wires-and-Groups#the-group-page). The device's [room](Rooms#checking-a-devices-area). |
+| *Keypad* | Only on the Alarm Panel, as its first tab. See [Alarm Panel](Security-Devices#alarm-panel). |
 | *Controls* | The device's live values and controls, e.g. a timer's *Trigger now* or the Presence Sensor's *Mobs* filter. |
 | *Home Assistant* | Only on blocks that can follow or switch Home Assistant, right after *Controls*. See [Binding Blocks](Binding-Blocks#home-assistant-tab). |
 | *Schedule* | Only on the Cron Timer. See [Timers](Timers#cron-timer). |
@@ -81,6 +86,7 @@ in adventure mode.
 What still works:
 
 - A right-click switches a lamp or a plug and presses the Wall Switch, as far as the device's access mode allows.
+- The Alarm Panel opens its *Keypad* tab, so players arm and disarm it as far as its access mode allows.
 - The device screen shows its *Controls* tab alone, without the device's topics, owner or diagnostics. The settings
   there are read-only, but a timer's *Trigger now* still works.
 - The Configurator works within reach only: there it opens the *Controls* tab, as sneak + right-click does. That

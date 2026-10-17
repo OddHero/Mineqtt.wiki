@@ -46,6 +46,15 @@ What each release brought, and what comes next. The full list of changes per rel
 - The [Container Observer](Container-and-Entity-Observer#container-observer): how full a chest, barrel, furnace or any other container is, and what it holds, by item id.
 - The [Entity Observer](Container-and-Entity-Observer#entity-observer): the entity in front, with its type, name, health and details, and its raw data on the Raw Link without foreign UUIDs. Players only by consent.
 
+## 0.11.0: security
+
+- The [Vibration Sensor](Security-Devices#vibration-sensor): what a sculk sensor hears, by kind, with players anonymous.
+- The [Speaker](Security-Devices#speaker): a siren with five tones, and announcements to the players nearby.
+- The [Smart Lock](Security-Devices#smart-lock) on doors, trapdoors, fence gates and containers, also against hoppers.
+- The [Alarm Panel](Security-Devices#alarm-panel): a keypad and Home Assistant's alarm panel, with a hashed code and a lockout after wrong codes.
+- The [Signal Beacon](Security-Devices#signal-beacon), which colours a beacon's beam.
+- A guide, [Secure Your Base](Secure-Your-Base), and an example security dashboard.
+
 ## Planned
 
 - Hardening, localisation and a documentation site.

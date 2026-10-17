@@ -24,8 +24,9 @@ What each device does with its Raw Link:
 | [Block Observer](Block-Observer-and-Placer#block-observer-payloads) | Sends its `payload` on every change, never retained |
 | [Block Placer](Block-Observer-and-Placer#block-placer) | Takes `place`, `clear` or a block |
 | [Entity Observer](Container-and-Entity-Observer#entity-observer-payloads) | Sends its `payload` whenever it changes |
+| [Vibration Sensor](Security-Devices#vibration-sensor) | Publishes each vibration's frequency, never retained |
 
-The Container Observer has no Raw Link.
+The Container Observer, the Speaker, the Smart Lock, the Alarm Panel and the Signal Beacon have no Raw Link.
 
 ## Setting a Raw Link
 

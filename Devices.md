@@ -1,4 +1,4 @@
-Every MineQTT block that talks MQTT is a device. This page lists the topics every device uses and describes the core devices one by one. Timers, the observers and the Block Placer have pages of their own.
+Every MineQTT block that talks MQTT is a device. This page lists the topics every device uses and describes the core devices one by one. Timers, the observers, the Block Placer and the security devices have pages of their own.
 
 ## Topics
 
@@ -29,8 +29,8 @@ Besides these topics a device can have a [Raw Link](Raw-Links): one extra topic 
 
 ## Availability
 
-- Lamps, outputs, plugs and Display Panels stay `online` while their chunk is unloaded. A command is queued and applied when the chunk loads.
-- Sensors, Wall Switches, timers, observers and Block Placers go `offline` when unloaded.
+- Lamps, outputs, plugs, Display Panels, Smart Locks and Signal Beacons stay `online` while their chunk is unloaded. A command is queued and applied when the chunk loads.
+- Sensors, Wall Switches, timers, observers, Block Placers, Speakers and Alarm Panels go `offline` when unloaded.
 
 ## Device overview
 
@@ -49,6 +49,11 @@ Besides these topics a device can have a [Raw Link](Raw-Links): one extra topic 
 | Block Placer | Block Emitter | Places and clears a block; see [Block Placer](Block-Observer-and-Placer#block-placer) |
 | Container Observer | | Shows what a container holds; see [Container Observer](Container-and-Entity-Observer#container-observer) |
 | Entity Observer | | Reports the entity in front; see [Entity Observer](Container-and-Entity-Observer#entity-observer) |
+| Vibration Sensor | | Hears what a sculk sensor hears; see [Vibration Sensor](Security-Devices#vibration-sensor) |
+| Speaker | | A siren and announcements; see [Speaker](Security-Devices#speaker) |
+| Smart Lock | | Locks a door or a container; see [Smart Lock](Security-Devices#smart-lock) |
+| Alarm Panel | | A keypad and Home Assistant's alarm panel; see [Alarm Panel](Security-Devices#alarm-panel) |
+| Signal Beacon | | Colours a beacon's beam; see [Signal Beacon](Security-Devices#signal-beacon) |
 
 How to use, open and rename devices in game is on [Using Devices](Using-Devices). The recipes are on [Crafting](Crafting).
 

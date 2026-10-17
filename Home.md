@@ -4,7 +4,7 @@ Maybe you want to know whether your virtual nuclear reactor is about to blow up.
 
 ## What MineQTT does
 
-- **MineQTT blocks are real smart-home devices.** Home Assistant discovers each placed block as its own device: Smart Lamp, Redstone Output, Redstone Input, Smart Plug, Presence Sensor, Climate Sensor, Wall Switch, Display Panel, timer, Block Observer, Block Placer, Container Observer and Entity Observer. They sit under one **MineQTT Bridge** device for the world.
+- **MineQTT blocks are real smart-home devices.** Home Assistant discovers each placed block as its own device: Smart Lamp, Redstone Output, Redstone Input, Smart Plug, Presence Sensor, Climate Sensor, Wall Switch, Display Panel, timer, Block Observer, Block Placer, Container Observer, Entity Observer, and the security devices: Vibration Sensor, Speaker, Smart Lock, Alarm Panel and Signal Beacon. They sit under one **MineQTT Bridge** device for the world.
 - **The bridge reports the world.** It publishes the world's time, weather and load and, for players who agree to it, who is online. See [World Telemetry](World-Telemetry) and [Privacy and Presence](Privacy-and-Presence).
 - **[Rooms](Rooms) put devices into Home Assistant areas.**
 - **Wires work without the broker.** You can wire devices to each other on the server, so local contraptions keep working without the broker. A Daylight Timer switches the lamps at sunset with no automation at all. See [Wires and Groups](Wires-and-Groups).
@@ -58,6 +58,8 @@ New here? Start with [Getting Started](Getting-Started).
 - [Timers](Timers): the Interval Timer, Daylight Timer, Alarm Clock and Cron Timer.
 - [Block Observer and Placer](Block-Observer-and-Placer): watch a block, or place and clear blocks.
 - [Container and Entity Observer](Container-and-Entity-Observer): what a container holds, and the entity in front.
+- [Security Devices](Security-Devices): the Vibration Sensor, Speaker, Smart Lock, Alarm Panel and Signal Beacon.
+- [Secure Your Base](Secure-Your-Base): an alarm system for your base, step by step, with Home Assistant.
 - [Using Devices](Using-Devices): right-click, name tags, device screens, access modes and adventure mode.
 - [Configurator](Configurator): the handheld tool, its modes and its explorer.
 - [Raw Links](Raw-Links): v1-style topics and wireless redstone.

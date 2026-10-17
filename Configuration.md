@@ -81,7 +81,7 @@ When the environment variable `MINEQTT_PASSWORD` is set, it replaces the configu
 - A player who owns as many devices cannot place another device (the action bar says why) or claim an ownerless one.
 - Operators are not limited.
 - Only placing and claiming are checked. Devices made by `/setblock`, `/clone` or structures are kept, and so are an owner's devices above a lowered limit.
-- The timers, the observers and the Block Placer are devices and count. The Bridge Console is no device and does not.
+- The timers, the observers, the Block Placer and the security devices are devices and count. The Bridge Console is no device and does not.
 
 **Wires** (`limits.maxWiresPerPlayer`): wires made from the console or a command block count for nobody.
 
@@ -154,6 +154,19 @@ These keys control [World Telemetry](World-Telemetry) and what is published abou
 - The data leaves out every UUID but the entity's own, player head profiles and book authors.
 - Details: [Entity Observer payloads](Container-and-Entity-Observer#entity-observer-payloads).
 
+## Speaker and Smart Lock
+
+| Key | Default | Meaning |
+|---|---|---|
+| `speaker.allowAnnouncements` | false | Whether Speakers show announcements to players. |
+| `speaker.announceInChat` | false | Announcements in the chat instead of the action bar. |
+| `speaker.maxRange` | 32 | The farthest any Speaker carries its sound and its announcements, in blocks (1-48), whatever its own *Range* says. |
+| `smartLock.opsBypass` | true | Operators open targets a Smart Lock keeps locked, as its owner does. |
+
+- `speaker.allowAnnouncements` off refuses every announcement, and the Speaker's *Last result* says so. The *Announcement* entity stays in Home Assistant either way, so discovery never changes with the key.
+- `smartLock.opsBypass` off: a locked target refuses an operator like anybody else the lock does not let in. Operators still break the plate and unlock it at the plate.
+- Details: [Speaker](Security-Devices#speaker), [Announcements](Security-Devices#announcements) and [Smart Lock](Security-Devices#smart-lock).
+
 ## Rooms
 
 | Key | Default | Meaning |
@@ -188,3 +201,11 @@ MineQTT 0.9.0 added `blockPlacer.containerUnlocks` (in `[blockPlacer]` on NeoFor
 ## Keys added in 0.10.0
 
 MineQTT 0.10.0 added `entityObserver.exportEntityData` (the table `[entityObserver]` on NeoForge, the **World** category on Fabric). An existing config gets its default, on.
+
+## Keys added in 0.11.0
+
+MineQTT 0.11.0 added the keys of the Speaker and the Smart Lock: `speaker.allowAnnouncements`, `speaker.announceInChat`, `speaker.maxRange` and `smartLock.opsBypass`.
+
+- **NeoForge:** they are the TOML tables `[speaker]` and `[smartLock]`.
+- **Fabric:** they are in the **World** category of the Mod Menu screen.
+- **An existing config needs no change.** Each key takes its default: announcements off, a range of 32 blocks, operators passing locks.

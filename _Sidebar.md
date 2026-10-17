@@ -10,6 +10,8 @@
 - [Timers](Timers)
 - [Block Observer and Placer](Block-Observer-and-Placer)
 - [Container and Entity Observer](Container-and-Entity-Observer)
+- [Security Devices](Security-Devices)
+- [Secure Your Base](Secure-Your-Base)
 - [Using Devices](Using-Devices)
 - [Configurator](Configurator)
 - [Raw Links](Raw-Links)

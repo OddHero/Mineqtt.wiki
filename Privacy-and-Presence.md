@@ -126,6 +126,13 @@ Some devices see players. They report them without their consent only as a count
   sharing; never their health, distance, details, position or entity data
   ([Players in front](Container-and-Entity-Observer#players-in-front)).
 - **Presence Sensor:** counts players nearby ([Presence Sensor](Devices#presence-sensor)).
+- **Vibration Sensor:** a player's vibration is anonymous. Its `source` is `player`, never their name, UUID, position
+  or distance ([Vibration Sensor](Security-Devices#vibration-sensor)).
+- **Smart Lock:** an *Attempt* says how and on what, never who ([Smart Lock](Security-Devices#smart-lock)).
+- **Alarm Panel:** *Trigger source* is the kind of device that triggered it, e.g. `Vibration Sensor`, never a player.
+  Its events never carry the code or who ([Alarm Panel](Security-Devices#alarm-panel)).
+- **Speaker:** an announcement's *Last result* never says who saw it or how many did
+  ([Announcements](Security-Devices#announcements)).
 
 ## Player topics in the explorer
 
