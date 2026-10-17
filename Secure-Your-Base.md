@@ -70,7 +70,8 @@ Make the wires with the Configurator's [Link mode](Configurator#link-mode): clic
 
 What each wire does:
 
-- **The perimeter** (`trigger_home`): somebody without access at the door or the chest, or the door opening. It triggers the panel in both armed modes.
+- **The perimeter** (`trigger_home`): somebody without access at the door, or the door opening. It triggers the panel in both armed modes.
+- **The chest** (`trigger_home` too): a refused hand at the chest is an intruder in either mode, so it goes with the perimeter, not with the inside.
 - **The inside** (`trigger_away`): the Hall Sensor hearing a player. It triggers the panel only armed away, so you can move around at home.
 - **The siren:** `triggered` sounds the Speaker and stops it when the panel is disarmed.
 - **The beacon:** lime disarmed, orange blinking while arming and pending, red armed, red blinking when triggered. Link mode offers this wire first between the two.
