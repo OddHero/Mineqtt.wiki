@@ -1,4 +1,4 @@
-MineQTT's five security devices came with MineQTT 0.11.0. Each works alone, and wired together they make one alarm system that Home Assistant arms and disarms:
+MineQTT's five security devices came with MineQTT 0.11.1. Each works alone, and wired together they make one alarm system that Home Assistant arms and disarms:
 
 - The [Vibration Sensor](#vibration-sensor) hears what a sculk sensor hears.
 - The [Speaker](#speaker) sounds a siren and shows announcements.

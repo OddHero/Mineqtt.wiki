@@ -202,9 +202,9 @@ MineQTT 0.9.0 added `blockPlacer.containerUnlocks` (in `[blockPlacer]` on NeoFor
 
 MineQTT 0.10.0 added `entityObserver.exportEntityData` (the table `[entityObserver]` on NeoForge, the **World** category on Fabric). An existing config gets its default, on.
 
-## Keys added in 0.11.0
+## Keys added in 0.11.1
 
-MineQTT 0.11.0 added the keys of the Speaker and the Smart Lock: `speaker.allowAnnouncements`, `speaker.announceInChat`, `speaker.maxRange` and `smartLock.opsBypass`.
+MineQTT 0.11.1 added the keys of the Speaker and the Smart Lock: `speaker.allowAnnouncements`, `speaker.announceInChat`, `speaker.maxRange` and `smartLock.opsBypass`.
 
 - **NeoForge:** they are the TOML tables `[speaker]` and `[smartLock]`.
 - **Fabric:** they are in the **World** category of the Mod Menu screen.

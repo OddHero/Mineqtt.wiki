@@ -42,7 +42,8 @@ Place it against a chest, barrel, furnace, hopper, shulker box or any other cont
 
 ## Entity Observer
 
-It reports the entity in front of its face. When you place it, its face points at you, as a dispenser's does.
+It reports the entity in front of its face: in a line straight out of it, or, with a spread, in an area. When you
+place it, its face points at you, as a dispenser's does.
 
 **State**
 
@@ -52,7 +53,7 @@ It reports the entity in front of its face. When you place it, its face points a
 - `living`, `health` and `max_health`
 - `distance`: blocks from the observer's face
 - `details` (see [Entity details](#entity-details))
-- `detect`, `range` and `payload` (settings)
+- `detect`, `range`, `spread` and `payload` (settings)
 - `location`
 
 **Settings**
@@ -62,6 +63,9 @@ It reports the entity in front of its face. When you place it, its face points a
   - `non_players`: every entity but players.
   - `mobs`: living entities that are not players, as the Presence Sensor counts mobs.
 - `range` (`/set/range`): how many block spaces straight out of the face it watches, 1-8, default 1.
+- `spread` (`/set/spread`, since 0.11.1): how many blocks the watched area reaches to each side of that line, 0-4,
+  default 0 (the line alone). Spread 1 watches a 3 by 3 area, spread 4 a 9 by 9 one, each `range` blocks deep. An
+  observer above a door facing down with range 3 and spread 1 sees anyone on the 3 by 3 porch below it.
 - `payload`: what the Raw Link sends; see [Entity Observer payloads](#entity-observer-payloads).
 
 **Home Assistant**
@@ -70,14 +74,14 @@ It reports the entity in front of its face. When you place it, its face points a
 - *Present*, *Count*, *Name* and *Distance* (in m).
 - *Health* and *Max health*. They read unknown for an entity that is not living, such as a minecart or a dropped item.
 - A *Changed* event when another entity becomes the nearest or the last one leaves, e.g. `{"event_type":"changed","entity":"minecraft:cow"}`. `entity` is empty when none is left.
-- The settings *Detect*, *Range* and *Payload*. *Payload* is disabled by default.
+- The settings *Detect*, *Range*, *Spread* and *Payload*. *Payload* is disabled by default.
 
 **Behaviour**
 
 - It looks twice a second. The state goes out at most once a second, the *Changed* event at most twice a second.
 - The nearest entity is the one it reports. `count` counts every entity in range.
 - Spectators are never counted.
-- It never loads a chunk. While the entities in front are not loaded, it keeps what it saw last.
+- It never loads a chunk. While the entities of any chunk its area touches are not loaded, it keeps what it saw last.
 
 ## Entity details
 
