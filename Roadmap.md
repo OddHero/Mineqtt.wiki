@@ -39,7 +39,7 @@ What each release brought, and what comes next. The full list of changes per rel
 ## 0.9.0: every Minecraft version
 
 - One jar per loader for every Minecraft release from 1.21 to 1.21.11 and from 26.1.2 to 26.3 ([Supported versions](Home#supported-versions)).
-- The Block Placer builds whatever is in the container behind it, chosen from Home Assistant.
+- The Block Placer builds whatever is in the container behind it, chosen from Home Assistant ([Choosing from the container](Block-Observer-and-Placer#choosing-from-the-container)).
 
 ## 0.10.0: the Container Observer and the Entity Observer
 
