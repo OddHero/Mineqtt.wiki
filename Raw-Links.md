@@ -61,6 +61,7 @@ Use a renamed paper on a device that has a Raw Link. It sets the link's channel 
 
 ## Allowed topics
 
+- In a level that another mod copies while the server runs, a Raw Link gets a topic of its own per level; see [Copies and Instances](Copies-and-Instances#raw-links-stay-in-their-level).
 - Players may only use topics in `acl.rawAllow` ([Topic access](Configuration#topic-access)).
 - By default that is `mineqtt/shared/…` and their own `<base>/<bridgeId>/raw/…`.
 - Topics that v1 blocks already used keep working for their owner.

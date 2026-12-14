@@ -16,6 +16,7 @@
 - [Configurator](Configurator)
 - [Raw Links](Raw-Links)
 - [Wires and Groups](Wires-and-Groups)
+- [Copies and Instances](Copies-and-Instances)
 - [Bridge Console](Bridge-Console)
 - [Crafting](Crafting)
 

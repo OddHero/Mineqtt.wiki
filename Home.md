@@ -64,6 +64,7 @@ New here? Start with [Getting Started](Getting-Started).
 - [Configurator](Configurator): the handheld tool, its modes and its explorer.
 - [Raw Links](Raw-Links): v1-style topics and wireless redstone.
 - [Wires and Groups](Wires-and-Groups): link devices on the server, and switch several devices as one.
+- [Copies and Instances](Copies-and-Instances): what a copied build keeps, and levels that are copied while the server runs.
 - [Bridge Console](Bridge-Console): the bridge's state, devices and groups in game.
 - [Crafting](Crafting): the recipes behind the Network Chip.
 

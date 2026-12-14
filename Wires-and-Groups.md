@@ -7,6 +7,7 @@ A wire connects a port of one device to a port of another device or of a [group]
 `powered` into a lamp's `state`.
 
 - A wire works on the server alone, without the broker.
+- Copied devices keep the wires between them; see [Copies and Instances](Copies-and-Instances#wires-in-a-copy).
 - An unloaded lamp or output gets the wire's value when its chunk loads.
 - Each wire has a mapping:
 

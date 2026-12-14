@@ -60,8 +60,9 @@ runs again at every load and config reload.
 
 | Command | What it does |
 |---|---|
-| `/mineqtt devices list` | Lists the devices |
-| `/mineqtt devices info <device>` | Shows one device, e.g. its fault, why its Raw Link is refused, how many legacy items it holds, and its twin health (`Twin:`) |
+| `/mineqtt devices list` | Lists the devices, without those in [instance levels](Copies-and-Instances#instance-levels) |
+| `/mineqtt devices list instances` | Lists the devices, with those in instance levels |
+| `/mineqtt devices info <device>` | Shows one device, e.g. its fault, why its Raw Link is refused, how many legacy items it holds, its twin health (`Twin:`), its level and the device it is a [copy](Copies-and-Instances) of |
 | `/mineqtt devices rename <device> <name>` | Renames a device |
 | `/mineqtt devices remove <device>` | Forgets a device without breaking its block |
 | `/mineqtt devices prune` | Forgets the devices whose block is gone |
@@ -128,6 +129,7 @@ What each twin key does: [Binding Blocks](Binding-Blocks#what-each-block-mirrors
 | `none` | No Raw Link |
 | `retain on\|off` | The retain switch |
 | `qos 0\|1` | The QoS |
+| `scope level\|global` | In a level that keeps its Raw Links to itself: the level's own topic (`level`, the default) or the plain one every level shares (`global`); see [One topic for every copy](Copies-and-Instances#one-topic-for-every-copy) |
 | `on <payload>` | The on payload; `""` clears it |
 | `off <payload>` | The off payload; `""` clears it |
 

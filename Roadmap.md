@@ -56,6 +56,11 @@ What each release brought, and what comes next. The full list of changes per rel
 - A guide, [Secure Your Base](Secure-Your-Base), and an example security dashboard.
 - The [Entity Observer](Container-and-Entity-Observer#entity-observer) watches an area with its spread, and subscriptions stay in place on brokers with an ACL.
 
+## 0.12.0: copies keep their wiring
+
+- Copied devices keep the wires between them, on every Minecraft version ([Copies and Instances](Copies-and-Instances)).
+- In levels that a mod copies while the server runs, every copy keeps its Raw Links to itself, its devices are named after the copy and stay out of Home Assistant, and nothing is left behind when the copy is deleted.
+
 ## Planned
 
 - Hardening, localisation and a documentation site.
